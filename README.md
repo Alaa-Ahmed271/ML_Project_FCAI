@@ -151,9 +151,12 @@ The app opens in your browser with three tabs:
 ## Team
 
 <!-- Add your team members here -->
-- Name 1
-- Name 2
-- Name 3
+- Alaa Ahmed
+- Menna Alaa
+- Youssef Mazhar
+- Ahmed Alaa
+- Arwa Mahmoud
+- Mohamed Tariq
 
 ---
 
