@@ -1,0 +1,39 @@
+{
+  "categories": [
+    "daisy",
+    "rose",
+    "sunflower"
+  ],
+  "img_size": 64,
+  "use_crop": true,
+  "n_images": 2279,
+  "n_train": 1595,
+  "n_val": 342,
+  "n_test": 342,
+  "n_features_before_pca": 1860,
+  "n_features_after_pca": 546,
+  "pca_variance": 0.98,
+  "cluster_to_label": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+  },
+  "silhouette_train": 0.03167735970452361,
+  "ensemble_name": "Hard: LR + KNN + SVM",
+  "val_acc": {
+    "Logistic Regression": 0.8713450292397661,
+    "KNN": 0.8508771929824561,
+    "K-Means": 0.7485380116959064,
+    "Scratch Logistic Regression": 0.8625730994152047,
+    "SVM": 0.8742690058479532,
+    "Ensemble (Voting)": 0.8771929824561403
+  },
+  "test_acc": {
+    "Logistic Regression": 0.8011695906432749,
+    "KNN": 0.8070175438596491,
+    "K-Means": 0.716374269005848,
+    "Scratch Logistic Regression": 0.8011695906432749,
+    "SVM": 0.8187134502923976,
+    "Ensemble (Voting)": 0.8128654970760234
+  }
+}
