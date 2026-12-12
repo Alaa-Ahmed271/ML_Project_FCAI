@@ -34,7 +34,6 @@ encoded_image = encode_background("Background.jpg")
 
 st.set_page_config(
     page_title="ML Multi-Model System",
-    page_icon="🤖",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
@@ -474,7 +473,7 @@ def label(text):
     )
 
 
-st.title("🤖 ML Multi-Model System")
+st.title(" ML Multi-Model System")
 
 st.sidebar.header("Project Overview")
 st.sidebar.subheader("1. Image Classification")
@@ -488,9 +487,9 @@ st.sidebar.write("Car price Prediction")
 
 
 t1, t2, t3 = st.tabs([
-    "🌼 Flower Image Classification",
-    "📩 Spam Text Detection",
-    "🚗 Car Price Prediction"
+    " Flower Image Classification",
+    " Spam Text Detection",
+    " Car Price Prediction"
 ])
 
 with t1:

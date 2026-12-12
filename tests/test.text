@@ -1,0 +1,56 @@
+part c English 
+<<<<<<<<<< spam >>>>>>>>>
+
+Congratulations! You've been selected to win a brand new iPhone 15. Click http://bit.ly/claim-prize-now to claim your free gift today!
+
+Your account has been suspended. Verify your details immediately at www.secure-bank-login.com or it will be closed within 24 hours.
+
+FREE entry! Text WIN to 80082 now to get a chance to win £500 cash. T&Cs apply
+
+<<<<<<<<<<< not spam >>>>>>>>>>>
+
+Hi mom, I reached the university safely. Will call you after the lecture
+
+Don't forget we have the project meeting at 3pm in the library. Bring your laptop
+
+Are you coming to the party on Friday? Let me know so I can tell the others
+
+
+
+part c Arabic 
+
+<<<<<<<<<< spam >>>>>>>>>
+تنبيه: تم إيقاف حسابك البنكي مؤقتا. لإعادة التفعيل سجل بياناتك من هنا hxxps://bank-verify[.]top/login	
+
+شحنتك وصلت للمركز ويجب دفع رسوم التوصيل 20 جنيه لإتمام التسليم من هنا hxxps://delivery-pay[.]info/x	
+
+<<<<<<<<<<< not spam >>>>>>>>>>>
+
+تم خصم مبلغ 250 جنيه من حسابك بنجاح. رصيدك الحالي 4,300 جنيه
+
+هنتقابل بكرة الساعة 5 في الكلية، متنساش تجيب الكتاب معاك	
+
+اهلا يا دكتور، ممكن ميعاد مناسب نراجع فيه مشروع التخرج؟
+
+
+
+part A 
+
+Year                    	2019	
+Make	                   toyota	
+Model	                    rav4	
+Extra details	             awd	
+Odometer	                5000	
+Body type	                 SUV	
+Condition	               excellent	
+Cylinders	               4 cylinders
+Title status	            clean	
+Drive	                     4wd	
+Fuel	                     gas	
+Transmission	          automatic	
+Photos                      14
+
+actual price   $21,000 
+
+
+command run              streamlit run GUI/GUI.py
